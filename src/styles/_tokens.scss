@@ -1,0 +1,31 @@
+// Playful Geometric — design/prompts/Playful-Geometric.txt
+$background: #fffdf5;
+$foreground: #1e293b;
+$muted: #f1f5f9;
+$muted-foreground: #64748b;
+$accent: #8b5cf6;
+$accent-foreground: #ffffff;
+$secondary: #f472b6;
+$tertiary: #fbbf24;
+$quaternary: #34d399;
+$border: #e2e8f0;
+$input-border: #cbd5e1;
+$card: #ffffff;
+$ring: #8b5cf6;
+
+$radius-sm: 8px;
+$radius-md: 16px;
+$radius-lg: 24px;
+$radius-full: 9999px;
+$border-width: 2px;
+
+$shadow-offset: 4px;
+$shadow-offset-hover: 6px;
+$shadow-offset-active: 2px;
+$shadow-card: 8px;
+
+$font-heading: "Outfit", system-ui, sans-serif;
+$font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+
+$container-max: 72rem;
+$ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);

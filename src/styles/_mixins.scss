@@ -1,0 +1,35 @@
+@use "./tokens" as *;
+
+@mixin transition-bounce {
+  transition:
+    transform 0.3s $ease-bounce,
+    box-shadow 0.3s $ease-bounce,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}
+
+@mixin shadow-pop($size: $shadow-offset) {
+  box-shadow: $size $size 0 0 $foreground;
+}
+
+@mixin shadow-card($color: $border) {
+  box-shadow: $shadow-card $shadow-card 0 0 $color;
+}
+
+@mixin shadow-card-mobile {
+  @media (max-width: 640px) {
+    box-shadow: 2px 2px 0 0 $border;
+  }
+}
+
+@mixin input-focus-visible {
+  border-color: $accent;
+  box-shadow: $shadow-offset $shadow-offset 0 0 $accent;
+  outline: none;
+}

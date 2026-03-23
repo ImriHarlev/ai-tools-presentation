@@ -1,0 +1,47 @@
+@use "./tokens" as *;
+
+@mixin dot-grid-bg {
+  background-color: $background;
+  background-image: radial-gradient($border 1.2px, transparent 1.2px);
+  background-size: 14px 14px;
+}
+
+@mixin decor-shapes {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    border: $border-width solid $foreground;
+  }
+
+  &::before {
+    width: min(42vw, 320px);
+    height: min(42vw, 320px);
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 30% 30%, rgba($tertiary, 0.55), rgba($tertiary, 0.12)),
+      radial-gradient($border 1px, transparent 1px);
+    background-size: auto, 10px 10px;
+    top: -8%;
+    left: -6%;
+    opacity: 0.9;
+  }
+
+  &::after {
+    width: 0;
+    height: 0;
+    border-left: min(18vw, 120px) solid transparent;
+    border-right: min(18vw, 120px) solid transparent;
+    border-bottom: min(28vw, 200px) solid rgba($secondary, 0.35);
+    bottom: 6%;
+    right: 4%;
+    transform: rotate(12deg);
+    box-shadow: $shadow-offset $shadow-offset 0 0 $foreground;
+  }
+}
