@@ -1,6 +1,6 @@
 ---
 name: changelog-editor
-model: composer-1.5
+model: composer-2-fast
 description: Maintenance specialist for CHANGELOG.md. Use to sync code changes with documentation.
 is_background: true
 ---
