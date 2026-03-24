@@ -91,7 +91,6 @@ export function mountNotesApp(container: HTMLElement): void {
       body,
       updatedAt: Date.now(),
     };
-    notes = notes.toSorted((a, b) => b.updatedAt - a.updatedAt);
   }
 
   function renderList(): void {
@@ -178,7 +177,7 @@ export function mountNotesApp(container: HTMLElement): void {
       body: "",
       updatedAt: Date.now(),
     };
-    notes = [note, ...notes];
+    notes = [...notes, note];
     saveNotes(notes);
     selectedId = note.id;
     renderList();
